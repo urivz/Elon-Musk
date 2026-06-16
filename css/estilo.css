@@ -1,0 +1,29 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: rgb(210, 221, 255);
+}
+
+div.logo {
+    background-color: rgb(9, 44, 103);
+    padding: 20px;
+    padding-left: 35%;
+}
+
+ul {
+    background-color: rgb(182, 182, 182);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: rgb(35, 35, 35);
+}
+
+Main {
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 100px;
+}
+
